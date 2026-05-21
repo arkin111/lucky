@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(rm -rf \"c:/Users/苏曼珲/Desktop/Work/智能体项目/lucky\\(ds\\)/client/src/assets\")",
+      "Bash(rm -f \"c:/Users/苏曼珲/Desktop/Work/智能体项目/lucky\\(ds\\)/client/public/vite.svg\")",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)"
+    ]
+  }
+}
